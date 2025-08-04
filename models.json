@@ -1,0 +1,38 @@
+{
+    "qwen0.6": {
+      "model": "models--Qwen--Qwen3-0.6B/snapshots/e6de91484c29aa9480d55605af694f39b081c455/",
+      "gpus": [0],
+      "memory_util":0.24,
+      "max_seq_len":8192
+    },
+    "qwen1.7": {
+      "model": "models--Qwen--Qwen3-1.7B/snapshots/0060bc56d46589041c1048efd1a397421b1142b5/",
+      "gpus": [1],
+      "memory_util":0.54,
+      "max_seq_len":8192
+    },
+    "qwen4": {
+      "model": "models--Qwen--Qwen3-4B/snapshots/531c80e289d6cff3a7cd8c0db8110231d23a6f7a/",
+      "gpus": [0],
+      "memory_util":0.7,
+      "max_seq_len":8192
+    },
+    "qwen8": {
+      "model": "models--Qwen--Qwen3-8B/snapshots/9c925d64d72725edaf899c6cb9c377fd0709d9c5/",
+      "gpus": [5],
+      "memory_util":0.95,
+      "max_seq_len":8192
+    },
+    "qwen14": {
+      "model": "models--Qwen--Qwen3-14B/snapshots/8268fe3026cb304910457689366670e803a6fd56/",
+      "gpus": [2],
+      "memory_util":0.95,
+      "max_seq_len":8192
+    },
+    "qwen32": {
+      "model": "models--Qwen--Qwen3-32B/snapshots/d47b0d4ae4b48fde975756bf360a63a9cca8d470/",
+      "gpus": [0, 1, 2, 3, 4, 5, 6, 7],
+      "memory_util":0.8,
+      "max_seq_len":40960
+    }
+  }

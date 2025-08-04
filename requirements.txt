@@ -1,0 +1,4 @@
+qwen-agent
+vllm
+openai
+requests
